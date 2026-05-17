@@ -1,0 +1,58 @@
+{
+  "name": "porcelain",
+  "version": "1.0.0",
+  "description": "Local-first evidence-backed AI research pipeline for ranked prospect review",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "ai",
+    "research-ops",
+    "lead-research",
+    "local-first",
+    "jsonl",
+    "human-review"
+  ],
+  "scripts": {
+    "porcelain": "tsx src/cli/index.ts",
+    "demo": "tsx src/cli/index.ts demo",
+    "demo:briefs": "tsx src/cli/index.ts demo --briefs",
+    "smoke:demo": "tsx src/cli/index.ts smoke-demo",
+    "audit:public": "tsx src/cli/index.ts audit-public",
+    "enrich": "tsx src/cli/index.ts enrich",
+    "gather": "tsx src/cli/index.ts gather",
+    "discover": "tsx src/cli/index.ts discover",
+    "run": "tsx src/cli/index.ts run",
+    "goal": "tsx src/cli/index.ts goal",
+    "guide": "tsx src/cli/index.ts guide",
+    "doctor": "tsx src/cli/index.ts doctor",
+    "capabilities": "tsx src/cli/index.ts capabilities",
+    "recommend-strategy": "tsx src/cli/index.ts recommend-strategy",
+    "seeds:dedupe": "tsx src/cli/index.ts seeds dedupe",
+    "sheets:push": "tsx src/cli/index.ts sheets push",
+    "sheets:pull-reviews": "tsx src/cli/index.ts sheets pull-reviews",
+    "typecheck": "tsc --noEmit",
+    "verify": "npm run typecheck && npm run lint && npm test",
+    "lint": "eslint src lib tests",
+    "test": "node --test --experimental-strip-types tests/*.test.ts"
+  },
+  "dependencies": {
+    "@types/papaparse": "^5.5.2",
+    "cheerio": "^1.2.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "execa": "^9.6.1",
+    "googleapis": "^171.4.0",
+    "papaparse": "^5.5.3",
+    "tsx": "^4.21.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "@types/node": "^25.2.3",
+    "@typescript-eslint/eslint-plugin": "^8.55.0",
+    "@typescript-eslint/parser": "^8.55.0",
+    "eslint": "^9.15.0",
+    "typescript": "5.9.3"
+  }
+}

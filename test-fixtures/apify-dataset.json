@@ -1,0 +1,13 @@
+[
+  {
+    "input_url": "https://example.test",
+    "pages_visited": 3,
+    "public_emails": ["info@example.test"],
+    "contact_form_url": "https://example.test/contact",
+    "marketplace_a_urls": ["https://marketplace_a.com/seller/example/profile"],
+    "marketplace_b_urls": ["https://marketplace_b.co.uk/str/example"],
+    "owned_store_signals": ["cart.js found"],
+    "physical_shop_signals": ["opening hours found"],
+    "source_urls": ["https://example.test/about"]
+  }
+]

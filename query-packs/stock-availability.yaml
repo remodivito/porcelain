@@ -1,0 +1,15 @@
+id: stock_availability
+description: Public signals around product availability and stock monitoring.
+target_customer: Retailers with public stock, availability, or catalogue monitoring evidence.
+default_target: 30
+candidate_multiplier: 6
+default_source_type: search_discovery
+default_source_quality_1_to_5: 3
+default_country: United Kingdom
+per_query_limit: 30
+dedupe_by: [normalized_domain, source_url, lead_id_seed]
+queries:
+  - retailer stock availability monitoring product catalogue
+  - ecommerce out of stock monitoring competitor stock
+  - independent shop stock status product pages UK
+  - public stock availability page retailer

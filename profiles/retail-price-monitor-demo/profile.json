@@ -1,0 +1,29 @@
+{
+  "id": "retail-price-monitor-demo",
+  "display_name": "Retail Price Monitor Demo Profile",
+  "profile_type": "prospect-ranking",
+  "description": "Synthetic GTM demo profile for ranking retailers by public competitor pricing, stock availability, evidence quality, and reviewability.",
+  "ranking_signals": [
+    "evidence_quality",
+    "source_quality",
+    "competitor_price_monitoring",
+    "stock_availability_monitoring",
+    "commercial_readiness"
+  ],
+  "review_outputs": [
+    "jsonl",
+    "csv",
+    "xlsx",
+    "html_report",
+    "action_queue",
+    "source_metrics",
+    "review_briefs"
+  ],
+  "guardrails": [
+    "No outreach automation.",
+    "No message drafts.",
+    "No guessed personal contact details.",
+    "Public routes are evidence only.",
+    "Human review columns are preserved by default."
+  ]
+}

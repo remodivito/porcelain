@@ -1,0 +1,12 @@
+{
+  "lead_id": "example-lead-id",
+  "review_status": "needs_review",
+  "human_verified": false,
+  "lead_status": "needs_evidence_check",
+  "reviewer_notes": "Check whether the public evidence is still current.",
+  "operator_notes": "",
+  "next_action": "verify_evidence",
+  "assigned_reviewer": "reviewer",
+  "bad_fit_reason": "",
+  "do_not_contact_manual": false
+}

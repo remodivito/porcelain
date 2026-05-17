@@ -1,0 +1,7 @@
+name,website_url,marketplace_a_url,marketplace_b_url,owned_store_url,country,city,source,notes
+Example UK Retail,https://uk-retail.example,https://www.marketplace_a.com/seller/ukretail/profile,https://www.marketplace_b.co.uk/str/ukretail,,United Kingdom,Leeds,manual,"Fake UK retailer with website, Marketplace A, and Marketplace B"
+Example Owned store Catalog,https://owned_store-catalog.example,,,https://owned_store-catalog.example,United Kingdom,Bristol,manual,"Fake owned-store retailer"
+Example Marketplace A Only,,https://www.marketplace_a.com/seller/marketplace_aonly/profile,,,Unknown,Unknown,manual,"Fake marketplace-only seller"
+Example Hobby Seller,,https://www.marketplace_a.com/seller/hobbycrate/profile,,,United States,Unknown,manual,"Fake hobby seller with small public footprint"
+Example Reissue Label,https://reissue-label.example,,,https://reissue-label.example,Germany,Berlin,manual,"Fake label and reissue seller"
+Example General Store,https://general-store.example,,,https://general-store.example,United States,Unknown,manual,"Fake broad ecommerce shop where catalog is not central"

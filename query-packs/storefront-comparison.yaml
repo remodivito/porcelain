@@ -1,0 +1,15 @@
+id: storefront_comparison
+description: Retailers with public storefront comparison or catalogue review signals.
+target_customer: Retailers whose public catalogue suggests repeat competitor review work.
+default_target: 30
+candidate_multiplier: 6
+default_source_type: search_discovery
+default_source_quality_1_to_5: 3
+default_country: United Kingdom
+per_query_limit: 30
+dedupe_by: [normalized_domain, source_url, lead_id_seed]
+queries:
+  - ecommerce store competitor comparison catalogue UK
+  - retailer product range competitor pricing public
+  - boutique retailer product catalogue pricing review
+  - online store price match competitor availability

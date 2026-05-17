@@ -1,0 +1,24 @@
+id: balanced
+description: Broad retail price-monitoring discovery pack.
+target_customer: Retailers with public competitor pricing, stock availability, or catalogue monitoring evidence.
+default_target: 30
+candidate_multiplier: 6
+default_source_type: search_discovery
+default_source_quality_1_to_5: 3
+default_country: United Kingdom
+per_query_limit: 30
+dedupe_by: [normalized_domain, source_url, lead_id_seed]
+queries:
+  - UK retailer competitor price monitoring stock availability
+  - independent ecommerce store price comparison product availability UK
+  - retail catalogue competitor pricing stock out of stock monitoring
+  - boutique retailer repricing stock availability public page
+  - query: competitor price monitoring retail inventory forum
+    source_type: pain_signal
+    source_quality_1_to_5: 5
+  - query: retail price watch stock availability spreadsheet workflow
+    source_type: pain_signal
+    source_quality_1_to_5: 5
+  - query: ecommerce competitor pricing stock monitoring tool alternative
+    source_type: pain_signal
+    source_quality_1_to_5: 5

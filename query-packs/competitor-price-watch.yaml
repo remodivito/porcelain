@@ -1,0 +1,15 @@
+id: competitor_price_watch
+description: Public signals that a retailer is monitoring competitor prices.
+target_customer: Retailers with public price-watch, comparison, or repricing evidence.
+default_target: 30
+candidate_multiplier: 6
+default_source_type: pain_signal
+default_source_quality_1_to_5: 5
+default_country: United Kingdom
+per_query_limit: 30
+dedupe_by: [normalized_domain, source_url, lead_id_seed]
+queries:
+  - retail competitor price monitoring spreadsheet
+  - ecommerce repricing competitor price watch
+  - independent retailer price comparison workflow
+  - product pricing changed competitor monitoring

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Porcelain Capabilities",
+  "type": "object",
+  "required": ["name", "description", "commands", "goals", "required_env", "guardrails", "verification_commands"],
+  "properties": {
+    "name": { "const": "porcelain" },
+    "description": { "type": "string" },
+    "commands": { "type": "array" },
+    "goals": { "type": "array" },
+    "required_env": { "type": "array" },
+    "guardrails": { "type": "array", "items": { "type": "string" } },
+    "verification_commands": { "type": "array", "items": { "type": "string" } }
+  }
+}
