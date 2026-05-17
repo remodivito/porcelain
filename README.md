@@ -6,7 +6,7 @@ It reads seed rows or query packs, gathers public evidence, asks a headless comm
 
 It does not send outreach, write message drafts, guess emails, automate private messages, or run a hosted backend.
 
-<img width="1246" height="536" alt="image" src="https://github.com/user-attachments/assets/6aebf330-1df3-45b4-81b1-1ef01bc62768" />
+<img width="1243" height="532" alt="image" src="https://github.com/user-attachments/assets/8dbe9976-bd7c-4e6e-8af3-58b34f8a6b9d" />
 
 ## Quickstart
 
