@@ -1,4 +1,4 @@
-# Porcelain
+![Porcelain](docs/assets/porcelain-banner.jpg)
 
 Porcelain is a local-first AI research pipeline for turning a fuzzy prospecting goal into a ranked, evidence-backed review queue.
 
@@ -113,3 +113,5 @@ This repository is intended as an open-source, source-run code sample. It is not
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Header painting: Johannes Vermeer, [*View of Delft*](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg), about 1660–1661, Mauritshuis, The Hague. Public domain.
